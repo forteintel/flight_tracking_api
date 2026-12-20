@@ -2,6 +2,7 @@
 
 The guides and endpoint reference on this page are reviewed on a regular cadence. Most recent touch points (newest first):
 
+- 2026-12-20: reviewed. Tip: read updatedUnix on a position fix to fade stale markers on a live map.
 - 2026-12-19: reviewed. Tip: read updatedUnix on a position fix to fade stale markers on a live map.
 - 2026-12-18: reviewed. Tip: use the ICAO code in name (for example UAE) to disambiguate a shared IATA code.
 - 2026-12-17: reviewed. Tip: use the ICAO code in name (for example UAE) to disambiguate a shared IATA code.
@@ -41,4 +42,3 @@ The guides and endpoint reference on this page are reviewed on a regular cadence
 - 2026-11-13: reviewed. Tip: completed past flights are cached, so repeat lookups return instantly.
 - 2026-11-12: reviewed. Tip: /schedules bills only for operating days; days with no service are free.
 - 2026-11-11: reviewed. Tip: /schedules bills only for operating days; days with no service are free.
-- 2026-11-10: reviewed. Tip: read updatedUnix on a position fix to fade stale markers on a live map.

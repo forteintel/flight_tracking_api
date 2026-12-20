@@ -2,6 +2,7 @@
 
 A new real flight example is added here every day: the request and the live JSON response from the FlightNerve `/airline` endpoint. Bring your own key from [flightnerve.com/register](https://flightnerve.com/register/).
 
+- [2026-12-20-AA100](2026-12-20-AA100.md)
 - [2026-12-19-EY46](2026-12-19-EY46.md)
 - [2026-12-18-TK1917](2026-12-18-TK1917.md)
 - [2026-12-17-IB676](2026-12-17-IB676.md)
@@ -121,4 +122,3 @@ A new real flight example is added here every day: the request and the live JSON
 - [2026-08-25-LX93](2026-08-25-LX93.md)
 - [2026-08-24-QR1002](2026-08-24-QR1002.md)
 - [2026-08-23-DL185](2026-08-23-DL185.md)
-- [2026-08-22-AA100](2026-08-22-AA100.md)
