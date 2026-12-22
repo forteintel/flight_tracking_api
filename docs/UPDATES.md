@@ -2,6 +2,7 @@
 
 The guides and endpoint reference on this page are reviewed on a regular cadence. Most recent touch points (newest first):
 
+- 2026-12-22: reviewed. Tip: /schedules bills only for operating days; days with no service are free.
 - 2026-12-21: reviewed. Tip: /schedules bills only for operating days; days with no service are free.
 - 2026-12-20: reviewed. Tip: read updatedUnix on a position fix to fade stale markers on a live map.
 - 2026-12-19: reviewed. Tip: read updatedUnix on a position fix to fade stale markers on a live map.
@@ -41,4 +42,3 @@ The guides and endpoint reference on this page are reviewed on a regular cadence
 - 2026-11-15: reviewed. Tip: the source field marks a position as live, partner or estimated.
 - 2026-11-14: reviewed. Tip: completed past flights are cached, so repeat lookups return instantly.
 - 2026-11-13: reviewed. Tip: completed past flights are cached, so repeat lookups return instantly.
-- 2026-11-12: reviewed. Tip: /schedules bills only for operating days; days with no service are free.
